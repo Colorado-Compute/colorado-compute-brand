@@ -24,7 +24,7 @@ flowchart LR
 | [`tokens/brand_tokens.yaml`](tokens/brand_tokens.yaml) | Machine-readable Flag-C (`v1`) and State of Colorado Sister (`v2`) tokens | Emits `dist/tokens.css`, `dist/tokens.json`, `dist/brand.json` |
 | [`tokens/chart_theme.yaml`](tokens/chart_theme.yaml) | Accessible chart series, gauges, map fills, and categorical ramps | Emits `dist/chart-theme.json` |
 | [`data/ladder.yaml`](data/ladder.yaml) & [`data/voice.yaml`](data/voice.yaml) | Canonical 5-Rung Compute Ladder order (`Personal` to `Star` + `Quantum`) & voice guardrails | Tested on every CI push |
-| [`assets/`](assets/logo/colorado-compute-logo.svg) | Flag-C Lamp Crew master SVG, `1000`/`400`/`256`/`64` PNGs, wordmarks, banners, Meshy 3D GLBs (`assets/3d/`), and OFL fonts | Ready for web, print, and 3D |
+| [`assets/`](assets/logo/colorado-compute-logo.svg) | Flag-C Lamp Crew SVGs, `6` Compute Ladder scene PNGs (`assets/scenes/`), `3` motion loops (`assets/clips/`), `3` Meshy 3D GLBs (`assets/3d/`), banners, and OFL fonts | Ready for web, print, and 3D |
 | [`art/prompts/`](art/prompts/fibo_2_0_scenes.json) | Palette-locked FIBO 2.0 scene and LTX-V 2.5 video clip structured specs | Cloud media queue |
 | [`board/brand-board.html`](board/brand-board.html) | Open in any browser or [GitHub Pages](https://colorado-compute.github.io/colorado-compute-brand/board/brand-board.html) to inspect logos, palettes, type, cast cards, and 3D assets | Live interactive reference specimen |
 
