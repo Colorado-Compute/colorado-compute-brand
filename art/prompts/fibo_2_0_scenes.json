@@ -1,0 +1,71 @@
+{
+  "schema": "colorado-compute.fibo-2.0.v1",
+  "palette_lock": {
+    "state_blue": "#001970",
+    "state_yellow": "#FFD100",
+    "state_red": "#C3002F",
+    "mountain_teal": "#35647E",
+    "turquoise": "#22B2C2",
+    "pine_green": "#20543C",
+    "evergreen": "#143D2B",
+    "flag_gold": "#FFC72C",
+    "terracotta": "#8C4A2A",
+    "paper": "#F7F3EB",
+    "white": "#FFFFFF"
+  },
+  "guardrails": [
+    "No third-party fantasy, game, or film trademarks",
+    "No AI-generated real people",
+    "Light-forward canvas with zero pure-black shadow voids"
+  ],
+  "scenes": [
+    {
+      "id": "rung-1-home-workbench",
+      "rung": 1,
+      "gnome": "The Maker",
+      "place": "The Home Workbench",
+      "lighting": "Bright morning Front Range window sunlight, soft cream bounce light",
+      "composition": "Isometric craft cutaway of a Colorado bungalow studio, timber workbench, translucent turquoise (#22B2C2) photonic dev kit, glowing flag gold (#FFC72C) glass lamp, crisp evergreen (#143D2B) contour linework on #F7F3EB background."
+    },
+    {
+      "id": "rung-2-gatehouse",
+      "rung": 2,
+      "gnome": "The Warden",
+      "place": "The Gatehouse",
+      "lighting": "Clear high-altitude noon daylight",
+      "composition": "Stone and timber municipal compliance gatehouse inspecting metered renewable energy feeds, closed-loop cooling pipes, Terracotta (#8C4A2A) and State Red (#C3002F) inspection seals, oak staff topped with warm gold lantern."
+    },
+    {
+      "id": "rung-3-sunlit-campus",
+      "rung": 3,
+      "gnome": "The Miner and Maker",
+      "place": "The Sunlit Campus Workshop",
+      "lighting": "Crisp high-altitude Colorado afternoon sun over sandstone foothills",
+      "composition": "University courtyard solar canopies overhead, passive sodium-ion battery banks, modular glass-and-timber compute pavilion with pine green (#20543C) louvers and turquoise (#22B2C2) trim, zero cooling tower plumes."
+    },
+    {
+      "id": "rung-4-geothermal-hall",
+      "rung": 4,
+      "gnome": "The Miner",
+      "place": "The Geothermal Hall",
+      "lighting": "Golden hour Front Range mountain light",
+      "composition": "Closed-loop stainless geothermal heat exchanger pipes entering a modern timber hall and branching warm glass conduits into a neighboring community winter greenhouse and town district heat loop."
+    },
+    {
+      "id": "rung-5-star-works",
+      "rung": 5,
+      "gnome": "All Crews",
+      "place": "The Star Works (Horizon)",
+      "lighting": "Crisp dawn light across high plains east of Fort Collins",
+      "composition": "Future-tense horizon research observatory silhouette echoing CSU ATLAS laser-fusion diagnostic rings, state blue (#001970) structural steel, five golden beacon lamps along the ridge."
+    },
+    {
+      "id": "beside-stargazers-observatory",
+      "rung": "quantum",
+      "gnome": "The Stargazer",
+      "place": "Stargazer's Observatory",
+      "lighting": "Twilight indigo sky (#001970) with crisp silver optics",
+      "composition": "Summit optical interferometer dome overlooking Boulder Flatirons, round brass-trimmed glass lenses, five-lamp lantern, optical table carrying coherent light beams."
+    }
+  ]
+}

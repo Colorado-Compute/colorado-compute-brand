@@ -1,0 +1,44 @@
+{
+  "license": "CC0-1.0",
+  "pipeline": "Meshy 3D (meshy-t2 geometry + meshy-7 2K PBR texture)",
+  "credits_spent": 45,
+  "generated_on": "2026-12-01",
+  "assets": [
+    {
+      "id": "solar-campus",
+      "title": "Solar Compute Campus Diorama (Rung 3)",
+      "glb": "assets/3d/solar-campus.glb",
+      "preview_png": "assets/3d/solar-campus.png",
+      "bytes_glb": 9555232,
+      "preview_task_id": "01a23364-a88b-71a1-aac1-fcbdfb8354aa",
+      "refine_task_id": "01a23365-5d03-70f9-99ec-4f90db7f3921",
+      "geometry_model": "meshy-t2",
+      "texture_model": "meshy-7",
+      "credits": 15
+    },
+    {
+      "id": "geothermal-campus",
+      "title": "Geothermal Compute Hall & Greenhouse Diorama (Rung 4)",
+      "glb": "assets/3d/geothermal-campus.glb",
+      "preview_png": "assets/3d/geothermal-campus.png",
+      "bytes_glb": 9567332,
+      "preview_task_id": "01a23364-b5b4-77f3-a368-f781f54be553",
+      "refine_task_id": "01a23365-6d33-7521-a168-35507d7a46c0",
+      "geometry_model": "meshy-t2",
+      "texture_model": "meshy-7",
+      "credits": 15
+    },
+    {
+      "id": "photonic-chip",
+      "title": "Optical Photonic Wafer Prop (Rung 1 & Quantum)",
+      "glb": "assets/3d/photonic-chip.glb",
+      "preview_png": "assets/3d/photonic-chip.png",
+      "bytes_glb": 4516636,
+      "preview_task_id": "01a23364-c2ac-7565-80fe-c5b4814da1d3",
+      "refine_task_id": "01a23365-7f26-7344-a1b3-caf584bb4cc9",
+      "geometry_model": "meshy-t2",
+      "texture_model": "meshy-7",
+      "credits": 15
+    }
+  ]
+}
