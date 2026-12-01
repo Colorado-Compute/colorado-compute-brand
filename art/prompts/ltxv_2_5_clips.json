@@ -1,0 +1,28 @@
+{
+  "schema": "colorado-compute.ltxv-2.5.v1",
+  "delivery_targets": ["MP4 (H.264)", "WebM (VP9 <= 1.5 MB)"],
+  "duration_seconds": "10 to 15",
+  "clips": [
+    {
+      "id": "solar-campus-flythrough",
+      "target_route": "/compute/",
+      "duration_sec": 12,
+      "camera": "Smooth slow orbital dolly across sunlit university solar arrays down into timber modular racks and sodium-ion battery storage.",
+      "visual_notes": "Daylight crisp air, moving golden light pulses representing surplus solar electrons powering campus GPUs while town utility meters stay steady."
+    },
+    {
+      "id": "geothermal-district-heat-loop",
+      "target_route": "/compute/",
+      "duration_sec": 12,
+      "camera": "Cross-section pan tracing closed-loop fluid from deep rock strata into server heat plates and onward to warm town greenhouses.",
+      "visual_notes": "Warm amber thermal flow lines against white and pine-green architectural linework, zero water evaporation."
+    },
+    {
+      "id": "photonic-waveguide-pulse",
+      "target_route": "/alliance/",
+      "duration_sec": 10,
+      "camera": "Macro orbit around beveled turquoise optical glass chip on state blue carrier substrate.",
+      "visual_notes": "Flag gold (#FFC72C) light packets routing silently across Front Range city nodes connecting Fort Collins, Boulder, Golden, Denver, and Colorado Springs."
+    }
+  ]
+}
