@@ -1,0 +1,65 @@
+{
+  "version": "1.0.0",
+  "min_series_contrast_vs_white": 3.0,
+  "series_v2_sister": [
+    {
+      "id": "primary",
+      "label": "State Blue",
+      "hex": "#001970"
+    },
+    {
+      "id": "secondary",
+      "label": "Mountain Teal",
+      "hex": "#35647E"
+    },
+    {
+      "id": "alert",
+      "label": "State Red",
+      "hex": "#C3002F"
+    },
+    {
+      "id": "accent",
+      "label": "Gold Ink",
+      "hex": "#8B5E14"
+    },
+    {
+      "id": "growth",
+      "label": "Pine Green",
+      "hex": "#20543C"
+    }
+  ],
+  "series_v1_flag_c": [
+    {
+      "id": "lead",
+      "label": "Gold Ink",
+      "hex": "#8B5E14"
+    },
+    {
+      "id": "govern",
+      "label": "Teal Ink",
+      "hex": "#0F5E55"
+    },
+    {
+      "id": "protect",
+      "label": "Terracotta",
+      "hex": "#8C4A2A"
+    },
+    {
+      "id": "positive",
+      "label": "Pine Green",
+      "hex": "#20543C"
+    },
+    {
+      "id": "neutral",
+      "label": "Stone",
+      "hex": "#5A6068"
+    }
+  ],
+  "surfaces": {
+    "paper": "#F7F3EB",
+    "surface": "#F2F4F8",
+    "gridline": "#E8E4DC",
+    "border": "#5A6068",
+    "axis_text": "#15191F"
+  }
+}

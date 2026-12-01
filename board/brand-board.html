@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Colorado Compute Brand Board</title>
+  <link rel="stylesheet" href="../dist/tokens.css" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: "Work Sans", system-ui, -apple-system, sans-serif;
+      background: var(--cc-paper, #F7F3EB);
+      color: var(--cc-ink, #15191F);
+      line-height: 1.45;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; display: grid; gap: 24px; }
+    .hero {
+      background: var(--cc-sister-white, #FFFFFF);
+      border: 2px solid var(--cc-sister-state-blue, #001970);
+      border-radius: 12px;
+      padding: 24px;
+      display: grid;
+      gap: 16px;
+    }
+    .hero-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cc-sister-state-blue, #001970);
+    }
+    h1, h2, h3 { font-family: "IBM Plex Serif", Georgia, serif; margin: 0; color: var(--cc-sister-state-blue, #001970); }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .grid-5 { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 12px; }
+    .card {
+      background: var(--cc-sister-white, #FFFFFF);
+      border: 1px solid var(--cc-mist, #E8E4DC);
+      border-radius: 8px;
+      padding: 16px;
+      display: grid;
+      gap: 10px;
+    }
+    .specimen-dark {
+      background: var(--cc-sister-night-navy, #000A33);
+      color: var(--cc-sister-white, #FFFFFF);
+      border-radius: 8px;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+    }
+    .specimen-light {
+      background: var(--cc-sister-surface, #F2F4F8);
+      border-radius: 8px;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+    }
+    .swatch {
+      border-radius: 8px;
+      border: 1px solid var(--cc-mist, #E8E4DC);
+      overflow: hidden;
+      background: var(--cc-sister-white, #FFFFFF);
+    }
+    .swatch-chip { height: 56px; width: 100%; }
+    .swatch-meta { padding: 8px 10px; font-size: 12px; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, monospace; }
+    .tag {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      background: var(--cc-sister-state-yellow, #FFD100);
+      color: var(--cc-sister-state-blue, #001970);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-top">
+        <div style="display:flex;align-items:center;gap:14px;">
+          <img src="../assets/logo/colorado-compute-logo.svg" alt="Colorado Compute Flag-C Lamp Crew Logo" width="64" height="64" />
+          <div>
+            <div class="eyebrow">Open-Source Brand Specimen</div>
+            <h1>Colorado Compute</h1>
+            <div><strong>Build the next computers here, for every Coloradan.</strong></div>
+          </div>
+        </div>
+        <div class="mono" style="font-size:12px;">
+          Sister Palette Locked 2026-12-01 | CC0 1.0 Public Domain
+        </div>
+      </div>
+      <img src="../assets/banners/colorado-compute-banner.png" alt="Colorado Compute Mountain Ridge Banner" style="width:100%;height:auto;border-radius:8px;" />
+    </header>
+
+    <section class="card">
+      <h2>1. Logo &amp; Wordmark Lockups (Flag-C Lamp Crew)</h2>
+      <div class="grid-2">
+        <div class="specimen-light">
+          <img src="../assets/logo/colorado-compute-logo.svg" alt="Full 5-Lamp Logo (>=200px)" width="88" height="88" />
+          <img src="../assets/logo/colorado-compute-favicon.svg" alt="Favicon Simplified Mark (<200px)" width="44" height="44" />
+          <img src="../assets/wordmark/wordmark_horizontal.svg" alt="Horizontal Wordmark" height="52" />
+        </div>
+        <div class="specimen-dark">
+          <img src="../assets/logo/mark_on_ink.svg" alt="Simplified Mark on Night Navy" width="56" height="56" />
+          <img src="../assets/wordmark/wordmark.svg" alt="Vertical Wordmark on Ink" height="96" />
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Dual Palette System (v2 State Sister + v1 Production Flag-C)</h2>
+      <div class="grid-3">
+        <div class="swatch"><div class="swatch-chip" style="background:#001970;"></div><div class="swatch-meta"><strong>State Blue</strong><div class="mono">#001970 | 15.29:1 on White</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#FFD100;"></div><div class="swatch-meta"><strong>State Yellow</strong><div class="mono">#FFD100 | 10.47:1 w/ State Blue</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#C3002F;"></div><div class="swatch-meta"><strong>State Red</strong><div class="mono">#C3002F | 6.25:1 on White</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#35647E;"></div><div class="swatch-meta"><strong>Mountain Teal</strong><div class="mono">#35647E | 6.41:1 on White</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#22B2C2;"></div><div class="swatch-meta"><strong>Turquoise (v1 Logo Field)</strong><div class="mono">#22B2C2 | Graphic shapes only</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#20543C;"></div><div class="swatch-meta"><strong>Pine Green (v1 Ring)</strong><div class="mono">#20543C | 7.92:1 on Paper</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#FFC72C;"></div><div class="swatch-meta"><strong>Flag Gold (Lamps)</strong><div class="mono">#FFC72C | Graphic + Keyline</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#8B5E14;"></div><div class="swatch-meta"><strong>Gold Ink (Lead Text)</strong><div class="mono">#8B5E14 | 5.12:1 on Paper</div></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#8C4A2A;"></div><div class="swatch-meta"><strong>Terracotta (Protect)</strong><div class="mono">#8C4A2A | 6.07:1 on Paper</div></div></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3. The Five Gnomes &amp; Compute Ladder</h2>
+      <div class="grid-5">
+        <div class="card" style="background:var(--cc-sister-surface,#F2F4F8);">
+          <span class="tag">Rung 1 | Makers</span>
+          <strong>The Maker</strong>
+          <div style="font-size:12px;">Home Workbench. Crafts optical glass wafers and local open-weight clusters.</div>
+        </div>
+        <div class="card" style="background:var(--cc-sister-surface,#F2F4F8);">
+          <span class="tag">Rung 2 | Protect</span>
+          <strong>The Warden</strong>
+          <div style="font-size:12px;">Gatehouse. Enforces renewable supply, zero potable water waste, and 6 harm rules.</div>
+        </div>
+        <div class="card" style="background:var(--cc-sister-surface,#F2F4F8);">
+          <span class="tag">Rungs 3 to 5 | Lead</span>
+          <strong>The Miner</strong>
+          <div style="font-size:12px;">Sunlit Workshop &amp; Geothermal Hall. Returns surplus heat, power, and water to town.</div>
+        </div>
+        <div class="card" style="background:var(--cc-sister-surface,#F2F4F8);">
+          <span class="tag">All Rungs | Govern</span>
+          <strong>The Runner</strong>
+          <div style="font-size:12px;">Civic Bridge. Clears permits in days and audits conflicting state rules.</div>
+        </div>
+        <div class="card" style="background:var(--cc-sister-surface,#F2F4F8);">
+          <span class="tag">Beside Ladder | Quantum</span>
+          <strong>The Stargazer</strong>
+          <div style="font-size:12px;">Summit Observatory. Connects CU/JILA/NIST quantum and horizon fusion science.</div>
+        </div>
+      </div>
+    </section>
+
+    <footer style="font-size:12px;color:var(--cc-stone,#5A6068);">
+      Legal notice: Colorado Compute is the trade name of Colorado AI Action, a 501(c)(4) social welfare organization.
+    </footer>
+  </div>
+</body>
+</html>

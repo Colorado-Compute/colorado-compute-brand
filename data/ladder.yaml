@@ -1,0 +1,66 @@
+{
+  "rungs": [
+    {
+      "rung": 1,
+      "name": "Personal computer",
+      "place": "Home Workbench",
+      "gnome": "The Maker",
+      "pillar": "Lead",
+      "tense": "present",
+      "power_water": "Low power / Zero cooling waste",
+      "horizon": "Today",
+      "summary": "Run transparent open-weight intelligence right on your desk."
+    },
+    {
+      "rung": 2,
+      "name": "Data center",
+      "place": "Gatehouse",
+      "gnome": "The Warden",
+      "pillar": "Protect",
+      "tense": "present_rules",
+      "power_water": "New renewables / Zero drinking water",
+      "horizon": "Today (Rules)",
+      "summary": "Enforce new renewable supply, closed-loop cooling, and annual public telemetry."
+    },
+    {
+      "rung": 3,
+      "name": "Solar computer",
+      "place": "Sunlit Campus Workshop",
+      "gnome": "The Miner + Maker",
+      "pillar": "Lead",
+      "tense": "modal_can",
+      "power_water": "Solar + BESS neutral / Zero potable water",
+      "horizon": "Vision: 2027 to 2028",
+      "summary": "University and builder clusters can run on sunlight plus batteries, keeping utility bills flat."
+    },
+    {
+      "rung": 4,
+      "name": "Planetary computer",
+      "place": "Geothermal Hall",
+      "gnome": "The Miner",
+      "pillar": "Lead",
+      "tense": "modal_can",
+      "power_water": "24/7 Baseload / Returns power, heat & water",
+      "horizon": "Vision: 2029+",
+      "summary": "Geothermal compute can send surplus baseload electricity, district heat, and treated water to town."
+    },
+    {
+      "rung": 5,
+      "name": "Star computer",
+      "place": "Star Works",
+      "gnome": "All Crews",
+      "pillar": "Lead",
+      "tense": "future_horizon",
+      "power_water": "Fusion horizon / Gives plenty",
+      "horizon": "Horizon: 2030s+",
+      "summary": "Fusion stays on the horizon as research anchors at CSU ATLAS prepare future compute sites."
+    }
+  ],
+  "beside_ladder": {
+    "name": "Quantum",
+    "place": "Stargazer's Observatory",
+    "gnome": "The Stargazer",
+    "pillar": "Lead",
+    "summary": "Colorado's quantum consortium invents the light-speed hardware beside all five rungs."
+  }
+}

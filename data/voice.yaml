@@ -1,0 +1,20 @@
+{
+  "preferred_terms": {
+    "solar_wind_geothermal": "renewable energy",
+    "fusion": "unlimited fusion (strictly future tense)",
+    "lab_name": "National Laboratory of the Rockies (formerly NREL)",
+    "organization": "Colorado Compute",
+    "legal_entity": "Colorado AI Action"
+  },
+  "forbidden_patterns": [
+    "—",
+    "–",
+    "clean energy",
+    "clean power",
+    "carbon-free",
+    "Big Tech",
+    "AI factory",
+    "super intelligence"
+  ],
+  "max_sentence_words_ui": 30
+}

@@ -1,0 +1,97 @@
+{
+  "brand": {
+    "name": "Colorado Compute",
+    "legal_name": "Colorado AI Action",
+    "legal_line": "Colorado Compute is the trade name of Colorado AI Action, a 501(c)(4) social welfare organization.",
+    "motto": "Build the next computers here, for every Coloradan.",
+    "hero": "The next computers can make life better for every Coloradan.",
+    "assistant": "Ask Colorado Compute",
+    "contact": "paul@coloradoai.us",
+    "website_primary": "coloradocompute.org",
+    "website_legacy": "coloradoai.us",
+    "adopted": "2026-05-26",
+    "renamed": "2026-10-17",
+    "sister_locked": "2026-12-01"
+  },
+  "v2_state_sister": {
+    "state_blue":    { "hex": "#001970", "role": "Primary navy ink, headings, dark rails, and buttons on light grounds" },
+    "state_yellow":  { "hex": "#FFD100", "role": "Primary highlight fill paired strictly with State Blue #001970 text" },
+    "state_red":     { "hex": "#C3002F", "role": "Protect alerts, callouts, and high-visibility highlights" },
+    "mountain_teal": { "hex": "#35647E", "role": "Govern accents, community tags, and Front Range elevation charts" },
+    "night_navy":    { "hex": "#000A33", "role": "Deepest contrast surface and hero code panels" },
+    "surface":       { "hex": "#F2F4F8", "role": "Subtle tinted panel surface (5% navy on white)" },
+    "white":         { "hex": "#FFFFFF", "role": "Primary light canvas" }
+  },
+  "v1_flag_c": {
+    "paper":            { "hex": "#F7F3EB", "role": "Primary warm paper background and card ground" },
+    "ink":              { "hex": "#15191F", "role": "Primary body copy" },
+    "stone":            { "hex": "#5A6068", "role": "Secondary captions, subtitles, and metadata" },
+    "mist":             { "hex": "#E8E4DC", "role": "Subtle table striping and raised cards" },
+    "turquoise":        { "hex": "#22B2C2", "role": "Flag-C primary identity field (graphic shapes only)" },
+    "pine_green":       { "hex": "#20543C", "role": "Flag-C body ring, links, and primary green fill" },
+    "evergreen":        { "hex": "#143D2B", "role": "Deepest green for outlines, 0.7u lamp keylines, and dark cards" },
+    "alpine_teal":      { "hex": "#1C8A7C", "role": "Govern display headings (large text and graphics)" },
+    "teal_ink":         { "hex": "#0F5E55", "role": "Govern small text (AAA accessible)" },
+    "flag_gold":        { "hex": "#FFC72C", "role": "Lead display disc and 5 Gnome lamps (shapes and dark-ground highlights)" },
+    "gold_ink":         { "hex": "#8B5E14", "role": "Lead readable gold ink on Paper and White" },
+    "sandstone":        { "hex": "#8C4A2A", "role": "Protect terracotta accent (AA+ text safe)" },
+    "charcoal":         { "hex": "#2C2F36", "role": "Tint surface inside Ink panels" },
+    "paper_dim":        { "hex": "#D5D0C5", "role": "Secondary copy on Ink panels" },
+    "stone_light":      { "hex": "#B4B2A9", "role": "Muted labels on Ink panels" },
+    "spruce":           { "hex": "#1F4E48", "role": "Legacy Lead fill preserved for v1 compatibility" },
+    "granite":          { "hex": "#475063", "role": "Legacy Govern fill preserved for v1 compatibility" },
+    "continental_gold": { "hex": "#C68A2E", "role": "Legacy muted gold preserved for print" },
+    "spruce_light":     { "hex": "#7BB3A8", "role": "Highlight teal on Ink panels" },
+    "granite_light":    { "hex": "#A8B3C2", "role": "Light slate label on Ink panels" },
+    "sandstone_light":  { "hex": "#D89568", "role": "Warm Protect highlight on Ink panels" }
+  },
+  "pillars": {
+    "lead":    { "v1_display": "flag_gold", "v1_text": "gold_ink", "v2_accent": "state_yellow", "v2_text": "state_blue" },
+    "govern":  { "v1_display": "alpine_teal", "v1_text": "teal_ink", "v2_accent": "mountain_teal", "v2_text": "mountain_teal" },
+    "protect": { "v1_display": "sandstone", "v1_text": "sandstone", "v2_accent": "state_red", "v2_text": "state_red" }
+  },
+  "illustration_only": {
+    "skin_1": "#F3D3BD",
+    "skin_2": "#E2AF8A",
+    "skin_3": "#C58A5C",
+    "skin_4": "#94603F",
+    "skin_5": "#64402B",
+    "blush": "#E9967E",
+    "hair_dark": "#2B211B",
+    "hair_brown": "#6A4127",
+    "hair_grey": "#DCD7CC",
+    "wood": "#9A6A3A"
+  },
+  "typography": {
+    "core": {
+      "display": "IBM Plex Serif",
+      "body": "Work Sans",
+      "mono": "JetBrains Mono"
+    },
+    "sister": {
+      "display": "Aileron",
+      "body": "Atkinson Hyperlegible",
+      "mono": "JetBrains Mono"
+    }
+  },
+  "spacing_px": [4, 8, 12, 16, 24, 32, 48, 64],
+  "radii_px": { "card": 8, "pill": 24 },
+  "wcag_pairs": [
+    ["v1_flag_c.ink", "v1_flag_c.paper"],
+    ["v1_flag_c.pine_green", "v1_flag_c.paper"],
+    ["v1_flag_c.evergreen", "v1_flag_c.paper"],
+    ["v1_flag_c.teal_ink", "v1_flag_c.paper"],
+    ["v1_flag_c.gold_ink", "v1_flag_c.paper"],
+    ["v1_flag_c.sandstone", "v1_flag_c.paper"],
+    ["v1_flag_c.stone", "v1_flag_c.paper"],
+    ["v2_state_sister.state_blue", "v2_state_sister.white"],
+    ["v2_state_sister.state_blue", "v2_state_sister.surface"],
+    ["v2_state_sister.state_blue", "v2_state_sister.state_yellow"],
+    ["v2_state_sister.state_red", "v2_state_sister.white"],
+    ["v2_state_sister.mountain_teal", "v2_state_sister.white"],
+    ["v2_state_sister.mountain_teal", "v2_state_sister.surface"],
+    ["v2_state_sister.night_navy", "v2_state_sister.white"],
+    ["v2_state_sister.white", "v2_state_sister.state_blue"],
+    ["v2_state_sister.state_yellow", "v2_state_sister.state_blue"]
+  ]
+}
